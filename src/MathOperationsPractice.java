@@ -76,31 +76,76 @@ public class MathOperationsPractice {
         double barang1= 15.99;
         double barang2= 15.99;
         double barang3= 15.99;
-        double pajak=8.0 /100;
+        double pajak=8.0;
 double hargaTotal= barang1+barang2+barang3;
-double hargaSetelahPajak= (hargaTotal*pajak );
+double hargaSetelahPajak= (hargaTotal*(pajak/100) );
 
 System.out.println("total harga barang = " + hargaTotal);
 System.out.println("harga setjalah pajak = " + hargaSetelahPajak);
         // - Konversi suhu dari Celsius ke Fahrenheit menggunakan rumus: F = (C * 9/5) + 32
         // Gunakan Celsius = 25
+        System.out.print("Masukan suhu dalam celcius: ");
+        double suhufahrenheit = 25;
+        double suhucelcius = (suhufahrenheit * 9/5) +32;
+        System.out.println(suhufahrenheit + "°F = " +suhucelcius + "°C");
 
         // - Hitung berapa minggu penuh dalam 50 hari dan berapa hari sisanya
+        int totalhari=50;
+        int satuminggu=7;
+        int totalminggu= totalhari/satuminggu;
+        int harisisa=totalhari%totalminggu;
+        System.out.println("Total hari= "+totalhari);
+        System.out.println("Total Minggu= "+ totalminggu);
+        System.out.println("Sisa hari= " + harisisa);
+
+
 
         // - Print semua kalkulasi dengan label dan format yang sesuai
 
         // ===== KALKULASI KOMPLEKS =====
-        // System.out.println("\\n=== KALKULASI KOMPLEKS ===");
+        System.out.println("\\n=== KALKULASI KOMPLEKS ===");
 
         // Latihan 4: Berlatih ekspresi matematika yang kompleks
         // - Hitung jarak menggunakan rumus: jarak = kecepatan * waktu
         // Gunakan kecepatan = 65.5 km/jam dan waktu = 2.75 jam
+        double kecepatan=65.5;
+        double waktu=2.75;
+        double jarak= kecepatan * waktu;
+        System.out.println("Kecepatan= " + kecepatan + "Km/jam");
+        System.out.println("waktu= " + waktu+ "jam");
+        System.out.println("Jarak= " + jarak+ "Km");
+
 
         // - Hitung bunga majemuk menggunakan rumus sederhana: jumlah = pokok * (1 + suku_bunga) ^ waktu
         // Gunakan Math.pow() untuk perpangkatan
         // pokok = 1000, suku_bunga = 0.05 (5%), waktu = 3 tahun
+        double pokok=1000;
+        double sukuBunga=0.05;
+        int waktu1=3;
+        double bungamajemuk= pokok* Math.pow((1 + sukuBunga), waktu1);
+        System.out.println("Pokok      : Rp " + pokok);
+        System.out.println("Suku bunga : " +(sukuBunga*100));
+        System.out.println("Waktu      : " + waktu1 +" Tahun");
+        System.out.println("Hasil: Rp " + bungamajemuk);
+
+
 
         // - Hitung rata-rata dari lima nilai ujian: 85, 92, 78, 96, 88
+        double ujian1=85;
+        double ujian2=92;
+        double ujian3=78;
+        double ujian4=96;
+        double ujian5=88;
+        double totalnilai= ujian1+ujian2+ujian3+ujian4+ujian5;
+        double ratanilaiujian= totalnilai/5;
+        System.out.println("Nilai ujian 1= " +ujian1);
+        System.out.println("Nilai ujian 2= " +ujian2);
+        System.out.println("Nilai ujian 3= " +ujian3);
+        System.out.println("Nilai ujian 4= " +ujian4);
+        System.out.println("Nilai ujian 5= " +ujian5);
+        System.out.println("Rata-rata Nilai ujian= "+String.format("%2f", ratanilaiujian));
+
+
 
         // - Print semua hasil dengan format yang proper (pertimbangkan menggunakan String.format())
     }
